@@ -1,6 +1,6 @@
 # Jatin Saini
 
-I build backend systems and AI tools in Python and TypeScript. Much of my work is about checking what a model gets right. For a merchant, that means being able to trace a sales figure back to an order. For a Hindi speaker giving directions, it means seeing the right place name in a transcript.
+I love building products and AI agents that help people make decisions in real time. I work mostly in Python and TypeScript.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/jatin-saini-7b64a6253/)
 
